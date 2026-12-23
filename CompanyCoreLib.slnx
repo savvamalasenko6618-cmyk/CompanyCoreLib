@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="CompanyCoreLib.Tests/CompanyCoreLib.Tests.csproj" Id="11f5b9a2-5a1e-442b-a249-53c5cabb3038" />
+  <Project Path="CompanyCoreLib/CompanyCoreLib.csproj" />
+  <Project Path="ConsoleApp1/CompanyCoreLibTest.csproj" />
+  <Project Path="DataProviderLib.Tests/DataProviderLib.Tests.csproj" Id="f063e613-db85-4225-a278-1fb2cf1064a0" />
+  <Project Path="DataProviderLib/DataProviderLib.csproj" Id="60698d4e-59fa-470a-b172-54e22540c19a" />
+  <Project Path="FakeDataProviderLib/FakeDataProviderLib.csproj" Id="893a36b2-1e8c-4eca-8e43-9b3cbadd972c" />
+</Solution>
